@@ -1,16 +1,132 @@
-# React + Vite
+# 📘 Projeto React Router – Estudo de Rotas e Componentes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto foi criado com o objetivo de **praticar e consolidar conceitos fundamentais do React**, com foco em **React Router**, **componentização**, **layout compartilhado** e **lazy loading**.
 
-Currently, two official plugins are available:
+Além de servir como parte do meu **portfólio profissional**, este repositório foi pensado como **material de estudo**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Objetivos do Projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Aprender a configurar rotas com React Router
+- Criar páginas usando componentes React
+- Implementar navegação sem recarregar a página
+- Trabalhar com layout compartilhado (Header, Sidebar e Footer)
+- Melhorar performance usando lazy loading (`React.lazy` e `Suspense`)
+- Tratar rotas inválidas (404)
+- Utilizar parâmetros de URL (`/user/:id`)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 Conceitos Trabalhados
+
+- Single Page Application (SPA)
+- React Router DOM
+- Componentes funcionais
+- Organização de pastas
+- Layout reutilizável
+- Lazy loading de páginas
+- Rotas dinâmicas
+- Página 404
+
+---
+
+## 🗂️ Estrutura de Pastas
+
+```bash
+src/
+ ├── components/
+ │    ├── Header.jsx
+ │    ├── Sidebar.jsx
+ │    └── Footer.jsx
+ ├── pages/
+ │    ├── Home.jsx
+ │    ├── About.jsx
+ │    ├── Contact.jsx
+ │    ├── User.jsx
+ │    └── NotFound.jsx
+ ├── App.jsx
+ └── main.jsx
+```
+
+---
+
+🚦 Rotas da Aplicação
+Rota Descrição
+/ Página inicial
+/about Página Sobre
+/contact Página de Contato
+/user/:id Página dinâmica de usuário
+
+- Página 404
+
+---
+
+⚙️ Tecnologias Utilizadas
+
+React
+
+React Router DOM
+
+JavaScript
+
+HTML
+
+CSS
+
+---
+
+▶️ Como Rodar o Projeto Localmente
+
+# Clonar o repositório
+
+```bash
+git clone https://github.com/renatodinizpro/react-router-basico.git
+```
+
+# Entrar na pasta
+
+```bash
+cd react-router-basico
+```
+
+# Instalar dependências
+
+```bash
+npm install
+```
+
+# Rodar o projeto
+
+```bash
+npm run dev
+```
+
+---
+
+📚 Para Quem é Este Projeto?
+
+Iniciantes em React
+
+Estudantes de front-end
+
+Pessoas aprendendo React Router
+
+---
+
+🚀 Próximos Passos
+
+Estilizar melhor a aplicação
+
+Criar navegação ativa com NavLink
+
+Proteger rotas (login)
+
+Integrar com uma API
+
+---
+
+👨‍💻 Autor
+
+Desenvolvido por Renato Diniz
+GitHub: https://github.com/renatodinizpro
